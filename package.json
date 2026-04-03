@@ -14,6 +14,6 @@
     "fastpack": "^0.9.1"
   },
   "devDependencies": {
-    "bsb-native": "4.0.6"
+    "bsb-native": "5.0.3"
   }
 }
